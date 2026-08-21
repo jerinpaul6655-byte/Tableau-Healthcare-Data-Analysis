@@ -1,12 +1,12 @@
 # Healthcare Data Analysis and Visualization using Tableau
 
-## 📌 Project Overview
+## Project Overview
 
 This project presents an interactive **Healthcare Data Analysis and Visualization** solution developed using **Tableau**. The objective is to transform healthcare records into meaningful visual insights that can help understand patient demographics, hospital distribution, admission patterns, billing information, and medication usage.
 
 The project uses a healthcare dataset containing patient, hospital, admission, billing, medication, and medical condition information. Tableau is used to explore the dataset through multiple visualization techniques and present the information in an easy-to-understand format.
 
-## 🎯 Objectives
+## Objectives
 
 * Analyze healthcare data using Tableau.
 * Understand patient age distribution and demographic patterns.
@@ -16,7 +16,7 @@ The project uses a healthcare dataset containing patient, hospital, admission, b
 * Demonstrate different Tableau visualization techniques.
 * Convert raw healthcare data into meaningful visual insights.
 
-## 📊 Dataset
+## Dataset
 
 The project uses the **Healthcare Dataset (`healthcare_dataset.csv`)**.
 
@@ -40,7 +40,7 @@ The dataset contains the following major attributes:
 | `Medication`         | Medication prescribed       |
 | `Test Results`       | Patient test result         |
 
-## 📈 Visualizations
+## Visualizations
 
 ### 1. Billing Amount by Admission Type
 
@@ -90,13 +90,13 @@ The packed bubble chart visualizes medication usage based on the number of patie
 
 Larger bubbles represent medications associated with a greater number of patient records.
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 * **Tableau** – Data visualization and analysis
 * **CSV** – Data source
 * **Tableau Workbook (`.twb`)** – Visualization and workbook configuration
 
-## 🔄 Project Workflow
+## Project Workflow
 
 ```text
 Healthcare Dataset
@@ -112,7 +112,7 @@ Chart Creation
 Healthcare Insights
 ```
 
-## 🔍 Key Analysis Areas
+## Key Analysis Areas
 
 The project focuses on four major areas of healthcare analytics:
 
@@ -128,7 +128,7 @@ The hospital treemap provides a visual comparison of patient distribution across
 **Medication Analysis**
 The packed bubble chart helps identify frequently occurring medications and their association with medical conditions.
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 1. Install **Tableau Desktop** or use a compatible Tableau environment.
 2. Download or clone this project.
@@ -138,11 +138,11 @@ The packed bubble chart helps identify frequently occurring medications and thei
 6. Open the individual worksheets to explore the visualizations.
 7. Interact with the charts to analyze the healthcare data.
 
-## 💡 Project Outcome
+## Project Outcome
 
 The project demonstrates how Tableau can be used to convert a large healthcare dataset into clear and meaningful visualizations. Different chart types are used for different analytical purposes, making it easier to understand patient demographics, hospital distribution, medication patterns, admission types, and healthcare billing.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 The project can be further improved by adding:
 
@@ -156,13 +156,13 @@ The project can be further improved by adding:
 * Additional calculated fields and parameters
 * Dashboard-level interactivity and drill-down features
 
-## 👨‍💻 Author
+## Author
 
 **Jerin Paul R**
 B.Tech – Artificial Intelligence and Data Science
 
 ---
 
-## 📄 Conclusion
+## Conclusion
 
 This Tableau project provides a practical example of **healthcare data visualization and exploratory analysis**. By applying multiple visualization techniques to healthcare records, the project demonstrates how data visualization can make complex datasets easier to understand and support data-driven analysis.
